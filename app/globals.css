@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root { --radius: 14px; }
+.container { @apply max-w-[1180px] mx-auto px-4; }
+.btn { @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-medium transition; }
+.btn-primary { @apply bg-ps-gold text-ps-dark hover:opacity-90 shadow; }
+.btn-outline { @apply border border-black/10 bg-white hover:bg-black/[0.03]; }
+.text-hero { @apply text-[28px] md:text-[36px] font-semibold tracking-tight; }
+h2.section { @apply text-[28px] md:text-[34px] font-semibold; }
+.hero-texture { background:
+  radial-gradient(800px 280px at 50% -10%, rgba(199,165,69,0.10), transparent 60%),
+  radial-gradient(600px 220px at 10% 0%, rgba(80,98,58,0.08), transparent 60%),
+  radial-gradient(600px 220px at 90% 0%, rgba(80,98,58,0.08), transparent 60%);
+}
